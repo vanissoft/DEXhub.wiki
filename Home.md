@@ -2,8 +2,15 @@ DEX HUB
 
 This project aims to be a portfolio management to be added to the Bitshares ecosystem.
 
+## Starting
+Download project and its dependencies and:
+1. Start main.py
+2. When Sanic is started start bitshares_data.py
+3. Go to url http://127.0.0.1:8808/main.html
 
-# Design decisions
+At this moment only "Limit Orders" function is enabled, the others modules stay here for borrowing widgets.
+
+## Design decisions
 1. Python.
 In finance applications there is need of confidence in the code not being doing bad things. Python offers readable code which allows the user to understand what is going behind the screen.
 2. HTML client. For user interface allowing a mix between charts and plain data web technologies are best suitables.
