@@ -20,3 +20,5 @@ In finance applications there is need of confidence in the code not being doing 
 6. Brython. Javascript functionality with Python syntax.
 6. Modularisation. The Brython module linked in each HTML ask data to the server and is responsible to paint to the screen.
 
+## Documentation progress
+[[Template system]]
