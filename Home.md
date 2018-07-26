@@ -5,7 +5,7 @@ This project aims to be a portfolio management to be added to the Bitshares ecos
 ## Starting
 Download project and its dependencies and:
 1. Start main.py
-2. When Sanic is started start bitshares_data.py
+2. When Sanic is started start dexhub_worker.py
 3. Go to url http://127.0.0.1:8808/main.html
 
 At this moment only "Limit Orders" function is enabled, the others modules stay here for borrowing widgets.
@@ -22,3 +22,5 @@ In finance applications there is need of confidence in the code not being doing 
 
 ## Documentation progress
 [[Template system]]
+
+
